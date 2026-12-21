@@ -3,7 +3,7 @@
 # unpinned on purpose, so CI always tests the newest release.
 pytest-homeassistant-custom-component
 # Lint, pinned so it only changes when Dependabot proposes an update.
-ruff==0.17.6
+ruff==0.17.8
 # Type checking (the lint job runs mypy on custom_components/media_mgmt; settings
 # in pyproject.toml).
-mypy==2.4.1
+mypy==2.5.0
